@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MedMatch — UK Medical School Predictor</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header>
+    <div class="logo">MedMatch</div>
+    <nav>
+      <a href="#how-it-works">How it works</a>
+      <a href="#schools">Schools</a>
+      <a href="#predictor">Get started</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Find your best shot at UK medical school</h1>
+      <p class="subtitle">
+        We combine your personal data with real admissions information — sourced from FOI requests,
+        student experiences, and public data — to give you an honest picture of where you stand.
+      </p>
+      <a href="#predictor" class="btn-primary">Check your chances</a>
+    </div>
+    <div class="hero-graphic">
+      <div class="stat-card">
+        <span class="stat-num">40+</span>
+        <span class="stat-label">UK med schools</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num">FOI</span>
+        <span class="stat-label">verified data</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num">Real</span>
+        <span class="stat-label">applicant insights</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="how-it-works" id="how-it-works">
+    <h2>How it works</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">01</div>
+        <h3>Enter your profile</h3>
+        <p>GCSEs, A-levels, UCAT/BMAT scores, work experience, and more.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">02</div>
+        <h3>We crunch the data</h3>
+        <p>We match your profile against anonymised applicant data and official admissions statistics.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">03</div>
+        <h3>See your chances</h3>
+        <p>Get a ranked list of schools with probability estimates and tailored advice for each.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="predictor" id="predictor">
+    <h2>Check your chances</h2>
+    <p class="section-sub">Fill in your details and we'll show you which schools suit you best.</p>
+
+    <form class="predictor-form" id="predictorForm">
+
+      <fieldset>
+        <legend>Academic results</legend>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="gcse-avg">GCSE average grade</label>
+            <select id="gcse-avg" name="gcse-avg">
+              <option value="">Select...</option>
+              <option>9 (A*)</option>
+              <option>8 (A*)</option>
+              <option>7 (A)</option>
+              <option>6 (B)</option>
+              <option>5 (C)</option>
+              <option>Below 5</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="predicted-grades">Predicted / achieved A-level grades</label>
+            <input type="text" id="predicted-grades" name="predicted-grades" placeholder="e.g. A*AA" maxlength="6" />
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Admissions tests</legend>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="ucat">UCAT total score</label>
+            <input type="number" id="ucat" name="ucat" placeholder="e.g. 2800" min="1200" max="3600" />
+          </div>
+          <div class="form-group">
+            <label for="ucat-sjt">UCAT SJT band</label>
+            <select id="ucat-sjt" name="ucat-sjt">
+              <option value="">Select...</option>
+              <option>Band 1</option>
+              <option>Band 2</option>
+              <option>Band 3</option>
+              <option>Band 4</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="bmat">BMAT total score <span class="optional">(if applicable)</span></label>
+            <input type="number" id="bmat" name="bmat" placeholder="e.g. 15.0" min="3" max="36" step="0.1" />
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Experience &amp; background</legend>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="work-exp">Clinical work experience</label>
+            <select id="work-exp" name="work-exp">
+              <option value="">Select...</option>
+              <option>200+ hours</option>
+              <option>100–200 hours</option>
+              <option>50–100 hours</option>
+              <option>Under 50 hours</option>
+              <option>None yet</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="widening-access">Widening access / contextual offer eligible?</label>
+            <select id="widening-access" name="widening-access">
+              <option value="">Select...</option>
+              <option>Yes</option>
+              <option>No</option>
+              <option>Not sure</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="graduate">Graduate applicant?</label>
+            <select id="graduate" name="graduate">
+              <option value="">Select...</option>
+              <option>Yes</option>
+              <option>No</option>
+            </select>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Preferences</legend>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="course-type">Preferred course type</label>
+            <select id="course-type" name="course-type">
+              <option value="">No preference</option>
+              <option>Problem-based learning (PBL)</option>
+              <option>Traditional lecture-based</option>
+              <option>Integrated</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="location">Preferred location</label>
+            <select id="location" name="location">
+              <option value="">No preference</option>
+              <option>London</option>
+              <option>England (outside London)</option>
+              <option>Scotland</option>
+              <option>Wales</option>
+              <option>Northern Ireland</option>
+            </select>
+          </div>
+        </div>
+      </fieldset>
+
+      <button type="submit" class="btn-primary">Show my results</button>
+    </form>
+
+    <div class="results-placeholder" id="results" hidden>
+      <h3>Your personalised school list will appear here.</h3>
+      <p>Full predictions are coming soon — we're currently loading admissions data. Sign up below to be notified.</p>
+      <form class="email-form" id="emailForm">
+        <input type="email" placeholder="your@email.com" required />
+        <button type="submit" class="btn-secondary">Notify me</button>
+      </form>
+    </div>
+
+  </section>
+
+  <section class="schools" id="schools">
+    <h2>Schools we cover</h2>
+    <p class="section-sub">Data sourced from FOI requests, published statistics, and community reports.</p>
+    <div class="school-grid">
+      <div class="school-tag">Oxford</div>
+      <div class="school-tag">Cambridge</div>
+      <div class="school-tag">Imperial</div>
+      <div class="school-tag">UCL</div>
+      <div class="school-tag">King's College London</div>
+      <div class="school-tag">St George's</div>
+      <div class="school-tag">BSMS (Brighton & Sussex)</div>
+      <div class="school-tag">Bristol</div>
+      <div class="school-tag">Birmingham</div>
+      <div class="school-tag">Manchester</div>
+      <div class="school-tag">Leeds</div>
+      <div class="school-tag">Sheffield</div>
+      <div class="school-tag">Newcastle</div>
+      <div class="school-tag">Liverpool</div>
+      <div class="school-tag">Leicester</div>
+      <div class="school-tag">Nottingham</div>
+      <div class="school-tag">Exeter</div>
+      <div class="school-tag">Plymouth</div>
+      <div class="school-tag">Hull York</div>
+      <div class="school-tag">Norwich (UEA)</div>
+      <div class="school-tag">Warwick (graduate)</div>
+      <div class="school-tag">Keele</div>
+      <div class="school-tag">Aston</div>
+      <div class="school-tag">Edinburgh</div>
+      <div class="school-tag">Glasgow</div>
+      <div class="school-tag">Dundee</div>
+      <div class="school-tag">Aberdeen</div>
+      <div class="school-tag">St Andrews</div>
+      <div class="school-tag">Cardiff</div>
+      <div class="school-tag">Swansea</div>
+      <div class="school-tag">Queen's Belfast</div>
+      <div class="school-tag">+ more</div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">MedMatch</div>
+      <p>Built to help UK medical school applicants make smarter choices.</p>
+      <p class="small">Data is aggregated from public sources and community submissions. Always verify with individual schools.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
