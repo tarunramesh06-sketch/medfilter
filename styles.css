@@ -40,11 +40,36 @@ header {
 }
 
 .logo {
-  font-size: 1.3rem;
-  font-weight: 700;
-  color: var(--text);
-  letter-spacing: -0.5px;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  text-decoration: none;
+  flex-shrink: 0;
 }
+
+.logo-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  display: block;
+}
+
+.logo-text {
+  font-size: 1.2rem;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  line-height: 1;
+}
+
+.logo-med {
+  color: var(--text);
+}
+
+.logo-match {
+  color: var(--accent);
+}
+
+.logo:hover { text-decoration: none; opacity: 0.9; }
 
 nav { display: flex; gap: 1.75rem; }
 nav a { color: var(--muted); font-size: 0.9rem; }
